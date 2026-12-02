@@ -35,7 +35,7 @@ pitpon（以下「開発者」）は、Android 向けアプリ「SIM AQUA」（�
 ## 8. お問い合わせ
 
 本ポリシーに関するお問い合わせは、次のメールアドレスまでお願いします。  
-**CONTACT_EMAIL**
+**nupotasu104@gmail.com**
 
 ---
 
@@ -76,4 +76,4 @@ If this policy changes, the new version and its date will be posted on this page
 ## 8. Contact
 
 If you have any questions about this policy, please contact:  
-**CONTACT_EMAIL**
+**nupotsu104**
